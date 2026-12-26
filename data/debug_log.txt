@@ -3861,3 +3861,4 @@
 2026-12-25T16:38:32.292223+00:00 | trip_updates: encji=181, dopasowanych_wierszy=253, z_surowym_delay=0
 2026-12-25T21:33:03.328625+00:00 | trip_updates: encji=174, dopasowanych_wierszy=223, z_surowym_delay=0
 2026-12-26T01:37:36.206199+00:00 | trip_updates: encji=0, dopasowanych_wierszy=0, z_surowym_delay=0
+2026-12-26T07:46:47.118888+00:00 | trip_updates: encji=186, dopasowanych_wierszy=256, z_surowym_delay=0
